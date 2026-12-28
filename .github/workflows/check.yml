@@ -7,7 +7,8 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: macos-26
+    # The app's macOS workflow builds the binaries. This job verifies files only.
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -24,9 +25,10 @@ jobs:
           if [[ "$GITHUB_REF_TYPE" == tag ]]; then test "$GITHUB_REF_NAME" = "v$version"; fi
           curl --proto '=https' --proto-redir '=https' -fsSL --retry 3 \
             "https://github.com/Misakago/dji-vibe-mic/archive/refs/tags/v$version.tar.gz" -o source.tar.gz
-          echo "$digest  source.tar.gz" | shasum -a 256 -c -
+          echo "$digest  source.tar.gz" | sha256sum -c -
           root="dji-vibe-mic-$version"
-          tar -xOzf source.tar.gz "$root/Resources/Info.plist" > Info.plist
-          test "$(plutil -extract CFBundleShortVersionString raw Info.plist)" = "$version"
+          actual="$(tar -xOzf source.tar.gz "$root/Resources/Info.plist" |
+            python3 -I -c 'import plistlib, sys; print(plistlib.loads(sys.stdin.buffer.read())["CFBundleShortVersionString"])')"
+          test "$actual" = "$version"
           tar -xOzf source.tar.gz "$root/Distribution/dji-vibe-mic.rb.in" |
             sed -e "s/@VERSION@/$version/g" -e "s/@SHA@/$digest/g" | cmp - "$cask"
