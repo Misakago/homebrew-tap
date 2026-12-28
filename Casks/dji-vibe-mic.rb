@@ -1,6 +1,6 @@
 cask "dji-vibe-mic" do
-  version "0.3.0"
-  sha256 "2e4c3d4fa6a18d0eb751767c41943caa199dc0276a208e2d26d603aedf3e09de"
+  version "0.3.1"
+  sha256 "e1a8541e3d5e44421beae7bc980d8f5447fa59ea6ff7d31861a7d741d48c8186"
 
   url "https://github.com/Misakago/dji-vibe-mic/archive/refs/tags/v#{version}.tar.gz"
   name "dji-vibe-mic"
@@ -38,8 +38,8 @@ cask "dji-vibe-mic" do
   ]
 
   caveats <<~EOS
-    Open dji-vibe-mic in Applications. Select 听写麦克风 in ChatGPT only.
+    Open dji-vibe-mic in Applications. Select 听写麦克风 only in your dictation app.
     If the input is pending, restart your Mac when convenient.
-    本机构建。仅在 ChatGPT 中选择「听写麦克风」。如显示待加载，请在方便时重启 Mac。
+    本机构建。只在听写客户端中选择「听写麦克风」。如显示待加载，请在方便时重启 Mac。
   EOS
 end
