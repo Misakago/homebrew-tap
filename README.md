@@ -1,35 +1,41 @@
 # Misakago Homebrew Tap
 
-[简体中文](https://github.com/Misakago/dji-vibe-mic#readme) · [English](https://github.com/Misakago/dji-vibe-mic/blob/main/README.en.md) · [日本語](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ja.md) · [한국어](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ko.md)
+[English](https://github.com/Misakago/dji-vibe-mic#readme) · [简体中文](https://github.com/Misakago/dji-vibe-mic/blob/main/README.zh-Hans.md) · [日本語](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ja.md) · [한국어](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ko.md)
 
-[**dji-vibe-mic**](https://github.com/Misakago/dji-vibe-mic) 将一代 DJI Mic Mini 的配对键映射到 macOS 上的听写、发送和撤销快捷键。独立第三方项目，与 DJI、OpenAI 或 Apple 无隶属或背书关系。
+[**dji-vibe-mic**](https://github.com/Misakago/dji-vibe-mic) maps the pairing button on a first-generation DJI Mic Mini to dictation, send and undo on macOS. This is an independent project with no affiliation with or endorsement by DJI, OpenAI or Apple.
 
-## 安装
+## Install
 
 ```sh
 brew install --cask misakago/tap/dji-vibe-mic
 ```
 
-需要 Apple Silicon、macOS 26 或更新版本、当前 Homebrew 和相应的 Xcode Command Line Tools。Cask 校验 GitHub 标签源码的 SHA256，在本机编译、签名并安装菜单栏应用与独立虚拟输入。未进行 Apple 公证。系统音频目录写入需要管理员授权。安装程序不会重启音频服务。
+Use an Apple silicon Mac running macOS 26 or later, a current Homebrew installation in its standard location, and Xcode or Command Line Tools with Swift 6.2 or later.
 
-在 Finder 中搜索 `dji-vibe-mic`。只在听写客户端中选择「听写麦克风」，保持系统默认设备不变。若提示待加载，请在方便时重启 Mac。首代发射器和接收器尚待实机验证。[首次使用与权限](https://github.com/Misakago/dji-vibe-mic#setup) · [验证范围](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Verification.md)
+Homebrew verifies the SHA256 digest of the tagged source. Your Mac builds and signs the menu bar app and its dedicated audio input locally. The build is ad hoc signed and has not been notarized by Apple. macOS asks for administrator approval to write the system audio plug-in. The installer never restarts the audio service.
 
-## 更新与卸载
+Open `dji-vibe-mic` in Applications or Spotlight. Choose **听写麦克风** in your dictation app only. Leave the system audio defaults unchanged. If the input shows **Not loaded**, restart your Mac when convenient.
 
-在「设备 → 软件更新」中确认安装，或使用以下命令。
+**The physical transmitter and receiver still need testing.** See [first use](https://github.com/Misakago/dji-vibe-mic#setup), [Mac test results](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Verification.md) and the [hardware checklist](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Hardware.md).
+
+## Update or uninstall
+
+Use **Device → Software Update** in the app or run the following command.
 
 ```sh
 brew upgrade --cask dji-vibe-mic
 ```
 
-先结束听写，再卸载应用与音频组件。
+End dictation before uninstalling the app and its audio input.
 
 ```sh
 brew uninstall --cask dji-vibe-mic
 ```
 
-默认保留偏好。要同时清除配置，在卸载命令中附加 `--zap`。最后一个 Cask 卸载后，可按需执行 `brew untap misakago/tap`。
+Preferences are kept by default. Add `--zap` to remove them. After uninstalling the last cask from this tap, you can remove the tap with `brew untap misakago/tap`.
 
-## 维护
+## Maintenance
 
-配方由[主仓库的发布脚本](https://github.com/Misakago/dji-vibe-mic/blob/main/Scripts/release.sh)根据固定的源码归档生成，两个仓库使用相同的版本标签。配方和项目原创代码使用 [MIT](LICENSE) 许可。
+The [release script](https://github.com/Misakago/dji-vibe-mic/blob/main/Scripts/release.sh) generates the cask from the tagged source archive. Both repositories use the same version tag. The tap checks the archive digest, embedded version and cask on Linux. App and audio driver tests run locally on macOS.
+
+The cask and original project code are available under the [MIT license](LICENSE).
