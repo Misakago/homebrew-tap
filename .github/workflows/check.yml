@@ -1,0 +1,32 @@
+name: Source checksum
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: macos-26
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify the tagged source and cask without installing
+        run: |
+          set -euo pipefail
+          cask=Casks/dji-vibe-mic.rb
+          ruby -c "$cask"
+          version="$(awk -F'"' '/^  version "/ {print $2}' "$cask")"
+          digest="$(awk -F'"' '/^  sha256 "/ {print $2}' "$cask")"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && "$digest" =~ ^[0-9a-f]{64}$ ]]
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then test "$GITHUB_REF_NAME" = "v$version"; fi
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 3 \
+            "https://github.com/Misakago/dji-vibe-mic/archive/refs/tags/v$version.tar.gz" -o source.tar.gz
+          echo "$digest  source.tar.gz" | shasum -a 256 -c -
+          root="dji-vibe-mic-$version"
+          tar -xOzf source.tar.gz "$root/Resources/Info.plist" > Info.plist
+          test "$(plutil -extract CFBundleShortVersionString raw Info.plist)" = "$version"
+          tar -xOzf source.tar.gz "$root/Distribution/dji-vibe-mic.rb.in" |
+            sed -e "s/@VERSION@/$version/g" -e "s/@SHA@/$digest/g" | cmp - "$cask"
