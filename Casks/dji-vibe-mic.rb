@@ -1,6 +1,6 @@
 cask "dji-vibe-mic" do
-  version "0.4.3"
-  sha256 "0e3b441b85a19904c62e3c3484d6913fa7059a8e2373dd90295996f522b26044"
+  version "1.0.0"
+  sha256 "3ab772aa8bf3e8a58960f2ec8426fb83d90805fd774d738b971145b3124f540c"
 
   url "https://github.com/Misakago/dji-vibe-mic/archive/refs/tags/v#{version}.tar.gz"
   name "dji-vibe-mic"
@@ -38,7 +38,8 @@ cask "dji-vibe-mic" do
   ]
 
   caveats <<~EOS
-    In Device, click Set Up Codex for a visual guide. Leave system audio defaults unchanged.
+    In Device, click Set Up Codex for a visual guide.
+    For Bluetooth, route both sound output and alerts to speakers or headphones, away from DJI.
     In Voice, select dji-vibe-mic (Virtual) and set the single-tap shortcut to Control-Option-D.
     Allow Accessibility in Device to send shortcuts. Use Test Dictation to check the virtual input.
     Press once to wake, then again when the action lights up. Avoid rapid double presses.
