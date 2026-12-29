@@ -1,6 +1,6 @@
 cask "dji-vibe-mic" do
-  version "0.3.1"
-  sha256 "e1a8541e3d5e44421beae7bc980d8f5447fa59ea6ff7d31861a7d741d48c8186"
+  version "0.3.2"
+  sha256 "7abdc68500a15436113a1825fb6077892d271cf2010cf7ba49d4ec842c39187e"
 
   url "https://github.com/Misakago/dji-vibe-mic/archive/refs/tags/v#{version}.tar.gz"
   name "dji-vibe-mic"
@@ -21,7 +21,7 @@ cask "dji-vibe-mic" do
 
   installer script: {
     executable: "Delivery.noindex/Deploy",
-    args:       ["install", "/Applications", version.to_s],
+    args:       ["install", "/Applications", version.to_s, "--open-on-first-install"],
     sudo:       false,
   }
 
@@ -38,8 +38,7 @@ cask "dji-vibe-mic" do
   ]
 
   caveats <<~EOS
-    Open dji-vibe-mic in Applications. Select 听写麦克风 only in your dictation app.
-    If the input is pending, restart your Mac when convenient.
-    本机构建。只在听写客户端中选择「听写麦克风」。如显示待加载，请在方便时重启 Mac。
+    In Device, click Set Up Codex. Leave system audio defaults unchanged.
+    If Dictation Mic shows "Not loaded", restart your Mac when convenient.
   EOS
 end

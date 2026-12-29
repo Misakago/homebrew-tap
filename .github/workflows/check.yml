@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   verify:
-    # The app's macOS workflow builds the binaries. This job verifies files only.
+    # Mac builds run locally. This Linux job verifies the release files only.
     runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:

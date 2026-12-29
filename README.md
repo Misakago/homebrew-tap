@@ -10,13 +10,15 @@
 brew install --cask misakago/tap/dji-vibe-mic
 ```
 
-Use an Apple silicon Mac running macOS 26 or later, a current Homebrew installation in its standard location, and Xcode or Command Line Tools with Swift 6.2 or later.
+Use an Apple silicon Mac running macOS 26 or later and [Homebrew](https://brew.sh/) in its standard location.
+
+**New Mac?** Apple’s [Command Line Tools](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools/) are enough. Full Xcode is optional. If the tools are missing, run `xcode-select --install`, finish the Apple installer, then run the Homebrew command. If your tools are too old, update them in **System Settings → General → Software Update**. The build needs Swift 6.2+ and the macOS 26 SDK or later.
 
 Homebrew verifies the SHA256 digest of the tagged source. Your Mac builds and signs the menu bar app and its dedicated audio input locally. The build is ad hoc signed and has not been notarized by Apple. macOS asks for administrator approval to write the system audio plug-in. The installer never restarts the audio service.
 
-Open `dji-vibe-mic` in Applications or Spotlight. If the input shows **Not loaded**, restart your Mac when convenient.
+A fresh Homebrew install opens **Device** automatically. Reopen `dji-vibe-mic` from Applications or Spotlight. If the input shows **Not loaded**, restart your Mac when convenient.
 
-To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), open **Settings → Voice** in the ChatGPT desktop app. Select **听写麦克风 (Virtual)** under **Microphone** and set **Global dictation → Single-tap shortcut** to **⌃⌥D**. Leave the macOS audio defaults unchanged.
+To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), click **Device → Set Up Codex ↗**. If ChatGPT opens the main Settings page, choose **Voice** in the sidebar. Select **听写麦克风 (Virtual)** under **Microphone** and set **Global dictation → Single-tap shortcut** to **⌃⌥D**. Leave the macOS audio defaults unchanged.
 
 **The physical transmitter and receiver still need testing.** See [first use](https://github.com/Misakago/dji-vibe-mic#setup), [Mac test results](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Verification.md) and the [hardware checklist](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Hardware.md).
 
