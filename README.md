@@ -22,7 +22,7 @@ To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), click **Devic
 
 After connecting, choose **Device → Global dictation → Test Dictation**. The app checks the dictation bar, virtual input and audio level. **Device → Diagnostics…** shows keystroke access. Driver 2.1.2 keeps the original UID. Restart your Mac when convenient if the old name is still listed.
 
-Press once to wake the selector. Release, wait for Dictate, Undo or Send to light up, then press again. A rapid double press can switch the transmitter to receiver mode and disconnect Bluetooth.
+Press once to wake the selector. Release, wait for Dictate, Send or Undo to light up, then press again. Change the order in **Shortcuts → Beat order**. Upgrades keep your existing order. A rapid double press can switch the transmitter to receiver mode and disconnect Bluetooth.
 
 **Before using Bluetooth shortcuts**, return to the app and complete the calibration in **Practice**. The app matches the timing to your transmitter and beat length, then uses it for both practice and everyday shortcuts. USB works independently.
 
