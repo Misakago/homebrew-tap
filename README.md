@@ -18,7 +18,7 @@ Homebrew verifies the SHA256 digest of the tagged source. Your Mac builds and si
 
 A fresh Homebrew install opens **Device** automatically. Reopen `dji-vibe-mic` from Applications or Spotlight. If the input shows **Not loaded**, restart your Mac when convenient.
 
-To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), click **Device → Set Up Codex ↗**. If ChatGPT opens the main Settings page, choose **Voice** in the sidebar. Select **听写麦克风 (Virtual)** under **Microphone** and set **Global dictation → Single-tap shortcut** to **⌃⌥D**. Leave the macOS audio defaults unchanged.
+To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), click **Device → Set Up Codex ↗**. Follow the illustrated guide and choose **Voice** in the ChatGPT Settings sidebar. Setup needs no Accessibility access. Select **听写麦克风 (Virtual)** under **Microphone** and set **Global dictation → Single-tap shortcut** to **⌃⌥D**. Leave the macOS audio defaults unchanged.
 
 **The physical transmitter and receiver still need testing.** See [first use](https://github.com/Misakago/dji-vibe-mic#setup), [Mac test results](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Verification.md) and the [hardware checklist](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Hardware.md).
 

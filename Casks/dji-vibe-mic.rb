@@ -1,6 +1,6 @@
 cask "dji-vibe-mic" do
-  version "0.3.2"
-  sha256 "7abdc68500a15436113a1825fb6077892d271cf2010cf7ba49d4ec842c39187e"
+  version "0.3.3"
+  sha256 "59f63f21e0f3de20a89e0ca88a32e5fe673e50863188bf2db21228d858bc1e3d"
 
   url "https://github.com/Misakago/dji-vibe-mic/archive/refs/tags/v#{version}.tar.gz"
   name "dji-vibe-mic"
@@ -38,7 +38,7 @@ cask "dji-vibe-mic" do
   ]
 
   caveats <<~EOS
-    In Device, click Set Up Codex. Leave system audio defaults unchanged.
+    In Device, click Set Up Codex for a visual guide. Leave system audio defaults unchanged.
     If Dictation Mic shows "Not loaded", restart your Mac when convenient.
   EOS
 end
