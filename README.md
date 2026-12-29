@@ -16,9 +16,11 @@ Use an Apple silicon Mac running macOS 26 or later and [Homebrew](https://brew.s
 
 Homebrew verifies the SHA256 digest of the tagged source. Your Mac builds and signs the menu bar app and its dedicated audio input locally. The build is ad hoc signed and has not been notarized by Apple. macOS asks for administrator approval to write the system audio plug-in. The installer never restarts the audio service.
 
-A fresh Homebrew install opens **Device** automatically. Reopen `dji-vibe-mic` from Applications or Spotlight. If the input shows **Not loaded**, restart your Mac when convenient.
+A fresh Homebrew install opens **Device** automatically. Reopen `dji-vibe-mic` from Applications or Spotlight. If the input shows **Not loaded** or **Reload pending**, stop all playback and recording, then use **Restart Audio…**. This requires approval and briefly interrupts audio in all apps. You can also restart your Mac later.
 
-To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), click **Device → Set Up Codex ↗**. Follow the illustrated guide and choose **Voice** in the ChatGPT Settings sidebar. Setup needs no Accessibility access. Select **听写麦克风 (Virtual)** under **Microphone** and set **Global dictation → Single-tap shortcut** to **⌃⌥D**. Leave the macOS audio defaults unchanged.
+To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), click **Device → Set Up Codex ↗**. Follow the illustrated guide and choose **Voice** in the ChatGPT Settings sidebar. Setup needs no Accessibility access. Select **dji-vibe-mic (Virtual)** under **Microphone** and set **Global dictation → Single-tap shortcut** to **⌃⌥D**. Leave the macOS audio defaults unchanged.
+
+After connecting, choose **Device → Global dictation → Test Dictation**. The app checks the dictation bar, virtual input and audio level. **Device → Diagnostics…** shows keystroke access. Driver 2.1.2 keeps the original UID. Restart your Mac when convenient if the old name is still listed.
 
 Press once to wake the selector. Release, wait for Dictate, Undo or Send to light up, then press again. A rapid double press can switch the transmitter to receiver mode and disconnect Bluetooth.
 

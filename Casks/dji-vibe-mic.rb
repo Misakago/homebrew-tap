@@ -1,6 +1,6 @@
 cask "dji-vibe-mic" do
-  version "0.4.0"
-  sha256 "992564abcbdfab7798351a96a3d87149863009ebfd6fec6663c4d16512dab932"
+  version "0.4.1"
+  sha256 "2a43231c48b67efe8e312f50b2337cf5fc1e37f46f34842fa19fbea32b543284"
 
   url "https://github.com/Misakago/dji-vibe-mic/archive/refs/tags/v#{version}.tar.gz"
   name "dji-vibe-mic"
@@ -39,8 +39,10 @@ cask "dji-vibe-mic" do
 
   caveats <<~EOS
     In Device, click Set Up Codex for a visual guide. Leave system audio defaults unchanged.
+    In Voice, select dji-vibe-mic (Virtual) and set the single-tap shortcut to Control-Option-D.
+    Use Test Dictation to check the shortcut and virtual input. Diagnostics shows keystroke access.
     Press once to wake, then again when the action lights up. Avoid rapid double presses.
     For Bluetooth shortcuts, complete calibration in Practice and save the timing.
-    If Dictation Mic shows "Not loaded" or "Reload pending", restart your Mac when convenient.
+    If Virtual Mic shows "Not loaded" or "Reload pending", use Restart Audio or restart your Mac.
   EOS
 end
