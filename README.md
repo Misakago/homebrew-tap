@@ -14,7 +14,9 @@ Use an Apple silicon Mac running macOS 26 or later, a current Homebrew installat
 
 Homebrew verifies the SHA256 digest of the tagged source. Your Mac builds and signs the menu bar app and its dedicated audio input locally. The build is ad hoc signed and has not been notarized by Apple. macOS asks for administrator approval to write the system audio plug-in. The installer never restarts the audio service.
 
-Open `dji-vibe-mic` in Applications or Spotlight. Choose **听写麦克风** in your dictation app only. Leave the system audio defaults unchanged. If the input shows **Not loaded**, restart your Mac when convenient.
+Open `dji-vibe-mic` in Applications or Spotlight. If the input shows **Not loaded**, restart your Mac when convenient.
+
+To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), open **Settings → Voice** in the ChatGPT desktop app. Select **听写麦克风 (Virtual)** under **Microphone** and set **Global dictation → Single-tap shortcut** to **⌃⌥D**. Leave the macOS audio defaults unchanged.
 
 **The physical transmitter and receiver still need testing.** See [first use](https://github.com/Misakago/dji-vibe-mic#setup), [Mac test results](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Verification.md) and the [hardware checklist](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Hardware.md).
 
