@@ -22,11 +22,13 @@ A fresh Homebrew install opens **Device** automatically. Reopen `dji-vibe-mic` f
 
 To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), click **Device → Set Up Codex ↗**. Follow the illustrated guide and choose **Voice** in the ChatGPT Settings sidebar. Setup needs no Accessibility access. Select **dji-vibe-mic (Virtual)** under **Microphone** and set **Global dictation → Single-tap shortcut** to **⌃⌥D**. Leave the macOS audio defaults unchanged.
 
+**Accessibility is required to send shortcuts.** Click **Device → Accessibility → Allow…** and approve the app in macOS. Under **Shortcuts**, **Start Dictation with One Press** opens the usual menu when Codex is busy or its state is unknown. **Dictation Only** skips the menu and calibration. Press once to start and once to stop.
+
 After connecting, choose **Device → Global dictation → Test Dictation**. The app checks the dictation bar, virtual input and audio level. **Device → Diagnostics…** shows keystroke access. Driver 2.1.2 keeps the original UID. Restart your Mac when convenient if the old name is still listed.
 
 Press once to wake the selector. Release, wait for Dictate, Send or Undo to light up, then press again. Change the order in **Shortcuts → Beat order**. Upgrades keep your existing order. A rapid double press can switch the transmitter to receiver mode and disconnect Bluetooth.
 
-**Before using Bluetooth shortcuts**, return to the app and complete the calibration in **Practice**. The app matches the timing to your transmitter and beat length, then uses it for both practice and everyday shortcuts. USB works independently.
+**Before using the Bluetooth menu**, return to the app and complete the calibration in **Practice**. The app matches the timing to your transmitter and beat length, then uses it for both practice and everyday shortcuts. USB works independently.
 
 Calibration has been tried with one first-generation transmitter. Other firmware versions, receiver behavior and long-term reliability still need testing. See [first use](https://github.com/Misakago/dji-vibe-mic#setup), [Mac test results](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Verification.md) and the [hardware checklist](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Hardware.md).
 
