@@ -2,7 +2,7 @@
 
 [English](https://github.com/Misakago/dji-vibe-mic#readme) · [简体中文](https://github.com/Misakago/dji-vibe-mic/blob/main/README.zh-Hans.md) · [日本語](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ja.md) · [한국어](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ko.md)
 
-[**dji-vibe-mic**](https://github.com/Misakago/dji-vibe-mic) maps the pairing button on a first-generation DJI Mic Mini to dictation, send and undo on macOS. This is an independent project with no affiliation with or endorsement by DJI, OpenAI or Apple.
+[**dji-vibe-mic**](https://github.com/Misakago/dji-vibe-mic) maps the pairing button on a first-generation DJI Mic Mini to dictation, undo and send on macOS. This is an independent project with no affiliation with or endorsement by DJI, OpenAI or Apple.
 
 ## Install
 
@@ -20,7 +20,11 @@ A fresh Homebrew install opens **Device** automatically. Reopen `dji-vibe-mic` f
 
 To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), click **Device → Set Up Codex ↗**. Follow the illustrated guide and choose **Voice** in the ChatGPT Settings sidebar. Setup needs no Accessibility access. Select **听写麦克风 (Virtual)** under **Microphone** and set **Global dictation → Single-tap shortcut** to **⌃⌥D**. Leave the macOS audio defaults unchanged.
 
-**The physical transmitter and receiver still need testing.** See [first use](https://github.com/Misakago/dji-vibe-mic#setup), [Mac test results](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Verification.md) and the [hardware checklist](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Hardware.md).
+Press once to wake the selector. Release, wait for Dictate, Undo or Send to light up, then press again. A rapid double press can switch the transmitter to receiver mode and disconnect Bluetooth.
+
+**Before using Bluetooth shortcuts**, return to the app and complete the calibration in **Practice**. The app matches the timing to your transmitter and beat length, then uses it for both practice and everyday shortcuts. USB works independently.
+
+Calibration has been tried with one first-generation transmitter. Other firmware versions, receiver behavior and long-term reliability still need testing. See [first use](https://github.com/Misakago/dji-vibe-mic#setup), [Mac test results](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Verification.md) and the [hardware checklist](https://github.com/Misakago/dji-vibe-mic/blob/main/Docs/Hardware.md).
 
 ## Update or uninstall
 

@@ -1,10 +1,10 @@
 cask "dji-vibe-mic" do
-  version "0.3.5"
-  sha256 "95d1a2524b5971c720dc72af5c81c3646bdb7cd776157fdb3b44ff39c5f2c8e6"
+  version "0.4.0"
+  sha256 "992564abcbdfab7798351a96a3d87149863009ebfd6fec6663c4d16512dab932"
 
   url "https://github.com/Misakago/dji-vibe-mic/archive/refs/tags/v#{version}.tar.gz"
   name "dji-vibe-mic"
-  desc "DJI Mic Mini pairing button for dictation, send and undo"
+  desc "DJI Mic Mini pairing button for dictation, undo and send"
   homepage "https://github.com/Misakago/dji-vibe-mic"
 
   depends_on arch: :arm64
@@ -39,6 +39,8 @@ cask "dji-vibe-mic" do
 
   caveats <<~EOS
     In Device, click Set Up Codex for a visual guide. Leave system audio defaults unchanged.
-    If Dictation Mic shows "Not loaded", restart your Mac when convenient.
+    Press once to wake, then again when the action lights up. Avoid rapid double presses.
+    For Bluetooth shortcuts, complete calibration in Practice and save the timing.
+    If Dictation Mic shows "Not loaded" or "Reload pending", restart your Mac when convenient.
   EOS
 end
