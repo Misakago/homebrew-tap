@@ -2,13 +2,15 @@
 
 [English](https://github.com/Misakago/dji-vibe-mic#readme) · [简体中文](https://github.com/Misakago/dji-vibe-mic/blob/main/README.zh-Hans.md) · [日本語](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ja.md) · [한국어](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ko.md)
 
-[**dji-vibe-mic**](https://github.com/Misakago/dji-vibe-mic) maps the pairing button on a first-generation DJI Mic Mini to dictation, undo and send on macOS. This is an independent project with no affiliation with or endorsement by DJI, OpenAI or Apple.
+[**dji-vibe-mic**](https://github.com/Misakago/dji-vibe-mic) maps the pairing button on a first-generation DJI Mic Mini to dictation, send and undo on macOS. This is an independent project with no affiliation with or endorsement by DJI, OpenAI or Apple.
 
 ## Install
 
 ```sh
 brew install --cask misakago/tap/dji-vibe-mic
 ```
+
+If Homebrew asks to trust a cask, check that it names `misakago/tap/dji-vibe-mic` before confirming.
 
 Use an Apple silicon Mac running macOS 26 or later and [Homebrew](https://brew.sh/) in its standard location.
 
@@ -45,6 +47,8 @@ brew uninstall --cask dji-vibe-mic
 Preferences are kept by default. Add `--zap` to remove them. After uninstalling the last cask from this tap, you can remove the tap with `brew untap misakago/tap`.
 
 ## Maintenance
+
+Require **Verified** on GitHub for new commits in both repositories. Check that the [commit API](https://docs.github.com/en/rest/commits/commits#get-a-commit) reports `verified: true` and `reason: valid` before tagging. Keep published tags unchanged.
 
 The [release script](https://github.com/Misakago/dji-vibe-mic/blob/main/Scripts/release.sh) generates the cask from the tagged source archive. Both repositories use the same version tag. The tap checks the archive digest, embedded version and cask on Linux. App and audio driver tests run locally on macOS.
 
