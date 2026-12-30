@@ -1,6 +1,6 @@
 cask "dji-vibe-mic" do
-  version "1.0.7"
-  sha256 "59e3537a238da076f0c6d9e368dc0817d47d1f1c95b090d6b860936b1fcc3c5e"
+  version "1.0.8"
+  sha256 "a63274271fe36b9a14a92d6a5dc4cad7d32c778896742b242c7e6a1631d66c5d"
 
   url "https://github.com/Misakago/dji-vibe-mic/archive/refs/tags/v#{version}.tar.gz"
   name "dji-vibe-mic"
