@@ -1,10 +1,10 @@
 cask "dji-vibe-mic" do
-  version "1.0.10"
-  sha256 "d837106a628a9fef3ea0eab8f5702a9131aab2997aeef8092a0ce37dc44ecfe2"
+  version "2.0.0"
+  sha256 "13ce0c5cfde9fc0670b9afc8267987efbedaa155262ffc39290ca08b0a409c85"
 
   url "https://github.com/Misakago/dji-vibe-mic/archive/refs/tags/v#{version}.tar.gz"
   name "dji-vibe-mic"
-  desc "DJI Mic Mini and Mini 2 pairing button for dictation, undo and send"
+  desc "Use a DJI Mic pairing button to dictate, send and undo"
   homepage "https://github.com/Misakago/dji-vibe-mic"
 
   depends_on arch: :arm64
@@ -48,6 +48,7 @@ cask "dji-vibe-mic" do
     Press once to open the menu, then press again when the action lights up.
     During Codex dictation, press once to stop. Avoid rapid double presses.
     For Bluetooth menu control, calibrate in Practice. Dictation Only skips the menu.
+    Browse six models in Practice. For experimental receivers, test the physical button there first.
     If Virtual Mic shows "Not loaded" or "Reload pending", use Restart Audio or restart your Mac.
   EOS
 end
