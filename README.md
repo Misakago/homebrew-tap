@@ -2,7 +2,9 @@
 
 [English](https://github.com/Misakago/dji-vibe-mic#readme) · [简体中文](https://github.com/Misakago/dji-vibe-mic/blob/main/README.zh-Hans.md) · [日本語](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ja.md) · [한국어](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ko.md)
 
-[**dji-vibe-mic**](https://github.com/Misakago/dji-vibe-mic) maps the pairing button on a first-generation DJI Mic Mini to dictation, send and undo on macOS. This is an independent project with no affiliation with or endorsement by DJI, OpenAI or Apple.
+[**dji-vibe-mic**](https://github.com/Misakago/dji-vibe-mic) maps the pairing button on a DJI Mic Mini to dictation, send and undo on macOS. This is an independent project with no affiliation with or endorsement by DJI, OpenAI or Apple.
+
+**Mini 2** has experimental Bluetooth support. Test one transmitter in Practice before using it in a blank document. See [hardware coverage and credits](https://github.com/Misakago/dji-vibe-mic#readme).
 
 ## Install
 

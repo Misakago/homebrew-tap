@@ -1,10 +1,10 @@
 cask "dji-vibe-mic" do
-  version "1.0.4"
-  sha256 "d84e82b1c6a803ca0cc048426c86f909906808b97d8a0bc56c23c426d39c8cef"
+  version "1.0.5"
+  sha256 "727ddbdc6ed4a402504496fce3d95b72de55406fadbc27dee678172183523e2c"
 
   url "https://github.com/Misakago/dji-vibe-mic/archive/refs/tags/v#{version}.tar.gz"
   name "dji-vibe-mic"
-  desc "DJI Mic Mini pairing button for dictation, undo and send"
+  desc "DJI Mic Mini and Mini 2 pairing button for dictation, undo and send"
   homepage "https://github.com/Misakago/dji-vibe-mic"
 
   depends_on arch: :arm64
