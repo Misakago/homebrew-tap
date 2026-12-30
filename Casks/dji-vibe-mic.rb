@@ -1,6 +1,6 @@
 cask "dji-vibe-mic" do
-  version "1.0.2"
-  sha256 "9f513bacb51e74f62d32c46917bf11f8fc8afe61ab17b9468f7695f1bbc92259"
+  version "1.0.3"
+  sha256 "2f3475adedf00425cd19dabff0ce65e82c72ba6ac23318c9271f7f2695cddc3d"
 
   url "https://github.com/Misakago/dji-vibe-mic/archive/refs/tags/v#{version}.tar.gz"
   name "dji-vibe-mic"
@@ -38,12 +38,14 @@ cask "dji-vibe-mic" do
   ]
 
   caveats <<~EOS
+    The installer keeps a local signing identity in your login keychain for future updates.
+    When upgrading from an older signature, macOS may ask for permissions once more.
     In Device, click Set Up Codex for a visual guide.
     Bluetooth protection restores previous sound and alert outputs when available.
     If Device reports a conflict, choose a safe output in Sound Settings.
     In Voice, select dji-vibe-mic (Virtual) and set the single-tap shortcut to Control-Option-D.
     Allow Accessibility in Device to send shortcuts. Use Test Dictation to check the virtual input.
-    Press once to start when Codex is idle. During dictation, press to open the menu.
+    Press once to open the menu.
     Press again when the action lights up. Avoid rapid double presses.
     For Bluetooth menu control, calibrate in Practice. Dictation Only skips the menu.
     If Virtual Mic shows "Not loaded" or "Reload pending", use Restart Audio or restart your Mac.

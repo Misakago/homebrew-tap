@@ -16,7 +16,7 @@ Use an Apple silicon Mac running macOS 26 or later and [Homebrew](https://brew.s
 
 **New Mac?** Apple’s [Command Line Tools](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools/) are enough. Full Xcode is optional. If the tools are missing, run `xcode-select --install`, finish the Apple installer, then run the Homebrew command. If your tools are too old, update them in **System Settings → General → Software Update**. The build needs Swift 6.2+ and the macOS 26 SDK or later.
 
-Homebrew verifies the SHA256 digest of the tagged source. Your Mac builds and signs the menu bar app and its dedicated audio input locally. The build is ad hoc signed and has not been notarized by Apple. macOS asks for administrator approval to write the system audio plug-in. The installer never restarts the audio service.
+Homebrew verifies the SHA256 digest of the tagged source. Your Mac builds and signs the menu bar app and its dedicated audio input locally. The app has not been notarized by Apple. Starting with 1.0.3, the installer reuses a dedicated signing identity in your login keychain. When migrating from an older signature, macOS may ask for Bluetooth or Accessibility access again. macOS asks for administrator approval to write the system audio plug-in. The installer never restarts the audio service.
 
 A fresh Homebrew install opens **Device** automatically. Reopen `dji-vibe-mic` from Applications or Spotlight. If the input shows **Not loaded** or **Reload pending**, stop all playback and recording, then use **Restart Audio…**. This requires approval and briefly interrupts audio in all apps. You can also restart your Mac later.
 
@@ -24,11 +24,11 @@ To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), click **Devic
 
 **Bluetooth sound protection** is on by default. Even a short alert played through DJI can interrupt button reports. When macOS switches to DJI on connection, the app tries to restore your previous sound and alert outputs separately. If DJI was already selected at launch or your headphones are gone, check **Device → Sound Settings…** and choose a safe output. The app never guesses a speaker. To use another audio manager, turn off **Device → Diagnostics… → Protect Sound Output**.
 
-**Accessibility is required to send shortcuts.** Click **Device → Accessibility → Open Settings…** and enable the app. If missing, add it from Applications with **+**. Under **Shortcuts**, **Start Dictation with One Press** is on by default. Updates keep your saved choice. **Dictation Only** skips the menu and calibration. Press once to start and once to stop.
+**Accessibility is required to send shortcuts.** Click **Device → Accessibility → Open Settings…** and enable the app. If missing, add it from Applications with **+**. The optional **Shortcuts → Dictation Only** mode skips the menu and calibration. Press once to start and once to stop.
 
 After connecting, choose **Device → Global dictation → Test Dictation**. The app checks the dictation bar, virtual input and audio level. **Device → Diagnostics…** shows keystroke access. Driver 2.1.2 keeps the original UID. Restart your Mac when convenient if the old name is still listed.
 
-When Codex is idle, press once to start dictation. During dictation or when the state is unclear, press once to open the selector. Wait for Dictate, Send or Undo to light up, then press again. Change the order in **Shortcuts → Beat order**. Upgrades keep your existing order. A rapid double press can switch the transmitter to receiver mode and disconnect Bluetooth.
+By default, press once to open the selector. Wait for Dictate, Send or Undo to light up, then press again. Change the order in **Shortcuts → Beat order**. Upgrades keep your existing order. A rapid double press can switch the transmitter to receiver mode and disconnect Bluetooth.
 
 **Before using the Bluetooth menu**, return to the app and complete the calibration in **Practice**. The app matches the timing to your transmitter and beat length, then uses it for both practice and everyday shortcuts. USB works independently.
 
