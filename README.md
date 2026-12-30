@@ -26,7 +26,7 @@ To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), click **Devic
 
 **Accessibility is required to send shortcuts.** Click **Device → Accessibility → Open Settings…** and enable the app. If missing, add it from Applications with **+**. The optional **Shortcuts → Dictation Only** mode skips the menu and calibration. Press once to start and once to stop.
 
-After connecting, choose **Device → Global dictation → Test Dictation**. The app checks the dictation bar, virtual input and audio level. **Device → Diagnostics…** shows keystroke access. Driver 2.1.2 keeps the original UID. Restart your Mac when convenient if the old name is still listed.
+On Bluetooth, **Device** shows the transmitter battery level when macOS reports a unique match. After connecting, choose **Device → Global dictation → Test Dictation**. The app checks the dictation bar, virtual input and audio level. **Device → Diagnostics…** shows keystroke access. Driver 2.1.2 keeps the original UID. Restart your Mac when convenient if the old name is still listed.
 
 By default, press once to open the selector. Wait for Dictate, Send or Undo to light up, then press again. Change the order in **Shortcuts → Beat order**. Upgrades keep your existing order. A rapid double press can switch the transmitter to receiver mode and disconnect Bluetooth.
 
@@ -36,7 +36,7 @@ Calibration has been tried with one first-generation transmitter. Other firmware
 
 ## Update or uninstall
 
-Use **Device → Software Update** in the app or run the following command.
+From 1.0.4, the app checks daily and shows a summary once per new release when idle. Choose **Update** to install or **Later** to keep working. You can always check manually in **Device → Software Update** or run the following command.
 
 ```sh
 brew upgrade --cask dji-vibe-mic
