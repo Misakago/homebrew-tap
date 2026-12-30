@@ -1,6 +1,6 @@
 # Misakago Homebrew Tap
 
-[English](https://github.com/Misakago/dji-vibe-mic#readme) · [简体中文](https://github.com/Misakago/dji-vibe-mic/blob/main/README.zh-Hans.md) · [日本語](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ja.md) · [한국어](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ko.md)
+[English](https://github.com/Misakago/dji-vibe-mic#readme) · [简体中文](https://github.com/Misakago/dji-vibe-mic/blob/main/README.zh-Hans.md) · [繁體中文](https://github.com/Misakago/dji-vibe-mic/blob/main/README.zh-Hant.md) · [日本語](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ja.md) · [한국어](https://github.com/Misakago/dji-vibe-mic/blob/main/README.ko.md)
 
 [**dji-vibe-mic**](https://github.com/Misakago/dji-vibe-mic) maps the pairing button on a DJI Mic Mini to dictation, send and undo on macOS. This is an independent project with no affiliation with or endorsement by DJI, OpenAI or Apple.
 
@@ -32,7 +32,7 @@ On Bluetooth, **Device** shows the transmitter battery level when macOS reports 
 
 The menu bar microphone badge means DJI audio is ready, even between dictations. A slash means listening is paused or audio is unavailable. Audio processing starts only when an app reads the virtual microphone.
 
-By default, press once to open the selector. Wait for Dictate, Send or Undo to light up, then press again. Change the order in **Shortcuts → Beat order**. Upgrades keep your existing order. A rapid double press can switch the transmitter to receiver mode and disconnect Bluetooth.
+By default, press once to open the selector. Wait for Dictate, Send or Undo to light up, then press again. While Codex is dictating through dji-vibe-mic, press once to stop without opening the selector. Change the order in **Shortcuts → Beat order**. Upgrades keep your existing order. A rapid double press can switch the transmitter to receiver mode and disconnect Bluetooth.
 
 **Before using the Bluetooth menu**, return to the app and complete the calibration in **Practice**. The app matches the timing to your transmitter and beat length, then uses it for both practice and everyday shortcuts. USB works independently.
 
