@@ -28,7 +28,7 @@ To [set up Codex](https://github.com/Misakago/dji-vibe-mic#codex), click **Devic
 
 **Accessibility is required to send shortcuts.** Click **Device → Accessibility → Open Settings…** and enable the app. If missing, add it from Applications with **+**. The optional **Shortcuts → Dictation Only** mode skips the menu and calibration. Press once to start and once to stop.
 
-On Bluetooth, **Device** shows the transmitter battery level when macOS reports a unique match. After connecting, choose **Device → Global dictation → Test Dictation**. The app checks the dictation bar, virtual input and audio level. **Device → Diagnostics…** shows keystroke access. Driver 2.1.2 keeps the original UID. Restart your Mac when convenient if the old name is still listed.
+On Bluetooth, **Device** shows the transmitter battery level when macOS reports a unique match. After connecting, choose **Device → Global dictation → Test Dictation**. The app checks the dictation bar, virtual input and audio level. **Device → Diagnostics…** shows keystroke access. Driver 2.1.3 keeps the original UID. Restart your Mac when convenient if the app reports a pending reload.
 
 The menu bar microphone badge means DJI audio is ready, even between dictations. A slash means listening is paused or audio is unavailable. Audio processing starts only when an app reads the virtual microphone.
 
